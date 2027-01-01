@@ -11,7 +11,7 @@
 <header>
   <img src="images/icon.png" alt="Spacer 图标">
   <h1>隐私政策</h1>
-  <p class="lead">生效日期：2026 年 12 月 27 日</p>
+  <p class="lead">生效日期：2027 年 1 月 1 日</p>
   <nav><a href="index.html">使用说明</a><a href="#en">English</a></nav>
 </header>
 
@@ -23,10 +23,11 @@
 
   <h3>2. 保存在你设备上的数据</h3>
   <p>为了让常用词排得更靠前，Spacer 会在你的设备上保存你用过的词、词组和设置。这些数据只存在本机，不会上传。删除 Spacer 后，这些数据会一并删除；在键盘上长按某个候选词，也可以单独删除它。</p>
-  <p>如果你打开了“剪切板”功能，Spacer 会在你打开剪切板时记下你当前复制的文字（最近 30 条，7 天后自动删除，置顶的保留），方便你再次输入。这些记录同样只存在本机，不会上传；密码管理器标记为机密的内容不会记下。你可以在键盘上删除单条记录，或在 Spacer App 里清除全部记录、关闭这个功能。</p>
+  <p>剪贴板记录默认在你打开面板时读取并记录当前复制的文字。选择“键盘显示时连续记录”后，Spacer 还会在键盘显示于普通文本框时读取并记录新复制的文字（最近 30 条，7 天后自动删除，置顶的保留），方便你再次输入。这些记录同样只存在本机，不会上传；密码管理器标记为机密的内容不会记下。你可以在键盘上删除单条记录，或在 Spacer App 里清除全部记录、关闭这个功能。</p>
 
-  <p>“提示粘贴最近复制的文字”默认关闭。开启后，键盘检查剪贴板变化编号和类型，不展示原文。点按提示才读取文字用于输入，不会为此保存正文或上传。自动翻译和历史记录由各自的开关控制。</p>
+  <p>“提示粘贴最近复制的文字”默认关闭。新开启时默认显示原文。键盘在普通文本框中读取并预览最近复制的文字，跳过标记为机密的内容。关闭“在提示中显示原文”后，粘贴提示仅检查变化编号和类型，点按才读取。旧版已开启的提示默认不显示原文。粘贴提示不会将正文写入历史记录或上传。自动翻译和历史记录由各自的开关控制。</p>
   <p>“自动翻译复制的文字”默认关闭。开启后，在普通文本框中，Spacer 会检查剪切板的变化编号，对新复制的文字进行一次本地翻译，使用本机语言识别和系统语言包展示译文。你可以关闭预览或点按插入完整译文。此功能不会上传内容，也不会将原文或译文写入剪切板记录。</p>
+  <p>“输入卡顿诊断”默认关闭，需要允许完全访问。开启后，设备会在本机记录时间、性能、事件序号、输入模式和设备状态，不记录输入文字、具体按键或触摸位置。日志不会自动上传。你可以在“关于”中自行导出，或关闭诊断并清除本机日志。</p>
   <h3>3. 词库下载</h3>
   <p>你在 Spacer App 里点“检查更新”或“下载”时，App 会从 dict.zxai.org（由 Cloudflare 托管）下载词库文件。请求里不包含你输入的内容、个人词库、剪切板或任何账号信息。和访问任何网站一样，你的 IP 地址和请求时间会到达托管服务商；我们不用这些信息识别你，也不做统计。Spacer 不会自动检查或在后台下载。</p>
 
@@ -52,14 +53,15 @@
 
 <h2 id="en">Privacy Policy (English)</h2>
 <div class="card" lang="en">
-  <p>Effective date: December 27, 2026. Spacer Keyboard ("Spacer") is developed by Z7k.</p>
+  <p>Effective date: January 1, 2027. Spacer Keyboard ("Spacer") is developed by Z7k.</p>
   <h3>1. We collect no data</h3>
   <p>Regular typing stays on your device. Optional dictation and third-party services are described below. Spacer has no accounts and uses no analytics, advertising or tracking tools.</p>
   <h3>2. Data kept on your device</h3>
   <p>To rank the words you use more often higher, Spacer stores the words, phrases and settings you use on your device only. They are never uploaded, and they are removed when you delete Spacer. You can also remove a single word by long-pressing it among the candidates.</p>
-  <p>Recent paste suggestions are off by default. When enabled, the keyboard checks the clipboard revision and types without displaying the text. The suggestion reads text only when tapped and does not store or upload it. Translation and history have separate controls.</p>
-  <p>If you turn on Clipboard, Spacer keeps the text you have copied when you open the clipboard panel (the latest 30 items; unpinned items are removed after 7 days), so you can type it again. These items also stay on your device and are never uploaded; items that password managers mark as concealed are not kept. You can delete an item on the keyboard, or clear them all and turn the feature off in the Spacer app.</p>
+  <p>Recent paste suggestions are off by default. When enabled, suggestions can read and preview copied text. If previews are disabled, suggestions read text only when tapped. Suggestions do not store or upload text. Translation and history have separate controls.</p>
+  <p>By default, clipboard history records copied text when you open the panel. If you opt into continuous recording, Spacer also reads and saves newly copied text while the keyboard is visible in a regular text field (the latest 30 items; unpinned items are removed after 7 days), so you can type it again. These items also stay on your device and are never uploaded; items that password managers mark as concealed are not kept. You can delete an item on the keyboard, or clear them all and turn the feature off in the Spacer app.</p>
   <p>Automatic clipboard translation is off by default. When enabled, Spacer checks for clipboard changes in regular text fields and reads new text for a one-time preview. Language detection and translation use on-device resources. You can dismiss the preview or tap to insert the full translation. This feature does not upload text or add it to clipboard history.</p>
+  <p>Typing diagnostics are off by default and require Full Access. When enabled, the keyboard logs timestamps, performance, event sequence numbers, input modes and device conditions locally. It does not log typed text, individual keys or touch locations. Logs are never uploaded automatically. In About, you can export them yourself or turn diagnostics off and clear the local logs.</p>
   <h3>3. Dictionary downloads</h3>
   <p>Only when you tap "检查更新" (Check for Updates) or "下载" (Download) in the Spacer app does the app connect to dict.zxai.org (hosted by Cloudflare) to download dictionary files. The requests carry nothing you typed, no personal words, no clipboard items and no account information. As with visiting any website, your IP address and the time of the request reach the hosting provider; we do not use them to identify you or for statistics. Spacer never checks or downloads in the background.</p>
   <h3>4. Full Access</h3>
